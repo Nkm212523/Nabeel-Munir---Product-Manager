@@ -42,6 +42,11 @@ I build products that move real numbers. Over 7+ years I've shipped fintech, AI-
 | 🛒 [**Souqly**](https://nkm212523.github.io/souqly/)<br>Smart cart & checkout | 📦 [**Souqly Seller**](https://nkm212523.github.io/souqly-seller/)<br>11.11 campaign tool | 🧴 [**Ateer**](https://nkm212523.github.io/ateer/)<br>Perfume brand app |
 | ✦ [**Nujoom**](https://nkm212523.github.io/nujoom/)<br>Shared loyalty program | ✈️ [**Sahra Air**](https://nkm212523.github.io/sahra-air/)<br>Disruption rebooking | 🏙️ [**Sukoon**](https://nkm212523.github.io/sukoon/)<br>Fractional real estate |
 
+### 🔬 Research & customer feedback
+- 🗣️ [Discovery kit](https://nkm212523.github.io/work/fawtar-discovery.html): research plan, screener, interview guide, synthesis
+- 📋 [Survey design](https://nkm212523.github.io/work/survey-design.html): NPS/CSAT with a live preview
+- 🔁 [Feedback process](https://nkm212523.github.io/work/feedback-process.html) + [▶ Feedback Hub prototype](https://nkm212523.github.io/feedback-hub/)
+
 ### 📂 Product writing
 - 📄 **PRD:** [Fawtar, e-invoicing & get-paid app for UAE SMEs](https://nkm212523.github.io/work/fawtar-prd.html)
 - 🔍 **Teardowns:** [Tabby](https://nkm212523.github.io/work/tabby-teardown.html) · [noon](https://nkm212523.github.io/work/noon-teardown.html)
