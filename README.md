@@ -22,7 +22,7 @@ I build products that move real numbers. Over 7+ years I've shipped fintech, AI-
 | **+10%** digital payments | Go-to-market for QR-based Scan & Pay |
 
 ### 🧭 What I'm working on
-- 🤖 AI-native B2B SaaS & ERP for UAE businesses
+- 🤖 AI-native B2B SaaS & ERP for UAE businesses, plus AI agents with proper evals and guardrails
 - 🏙️ Fractional real estate investment (PropTech)
 - 🔗 UAE government integrations: UAE Pass, GDRFA
 
@@ -35,12 +35,17 @@ I build products that move real numbers. Over 7+ years I've shipped fintech, AI-
 - Product Strategy & Roadmapping, Product School
 - BSc (Hons) Marketing & Supply Chain Management, Brunel University London
 
-### 📂 Product work
-- 📄 **PRD:** [Fawtar, e-invoicing & get-paid app for UAE SMEs](https://nkm212523.github.io/work/fawtar-prd.html) · [▶ clickable prototype](https://nkm212523.github.io/fawtar/)
+### ▶ Clickable prototypes
+| | | |
+|---|---|---|
+| 🧾 [**Fawtar**](https://nkm212523.github.io/fawtar/)<br>E-invoicing for UAE SMEs | 🤖 [**Rafiq AI**](https://nkm212523.github.io/rafiq-ai/)<br>AI support agent + evals | ◐ [**Mizan AI**](https://nkm212523.github.io/mizan-ai/)<br>SME finance copilot |
+| 🛒 [**Souqly**](https://nkm212523.github.io/souqly/)<br>Smart cart & checkout | 📦 [**Souqly Seller**](https://nkm212523.github.io/souqly-seller/)<br>11.11 campaign tool | 🧴 [**Ateer**](https://nkm212523.github.io/ateer/)<br>Perfume brand app |
+| ✦ [**Nujoom**](https://nkm212523.github.io/nujoom/)<br>Shared loyalty program | ✈️ [**Sahra Air**](https://nkm212523.github.io/sahra-air/)<br>Disruption rebooking | 🏙️ [**Sukoon**](https://nkm212523.github.io/sukoon/)<br>Fractional real estate |
+
+### 📂 Product writing
+- 📄 **PRD:** [Fawtar, e-invoicing & get-paid app for UAE SMEs](https://nkm212523.github.io/work/fawtar-prd.html)
 - 🔍 **Teardowns:** [Tabby](https://nkm212523.github.io/work/tabby-teardown.html) · [noon](https://nkm212523.github.io/work/noon-teardown.html)
 - 📊 **Case study:** [Daraz co-branded card, BNPL & Scan & Pay](https://nkm212523.github.io/work/daraz-cobranded-card-bnpl.html)
-
-All of it lives on my site: [nkm212523.github.io](https://nkm212523.github.io/#writing).
 
 ---
 📍 Dubai, UAE · Open to Senior/Lead PM roles in Fintech, B2B SaaS & E-Commerce across the GCC
