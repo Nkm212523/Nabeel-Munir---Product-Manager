@@ -41,6 +41,7 @@ I build products that move real numbers. Over 7+ years I've shipped fintech, AI-
 | 🧾 [**Fawtar**](https://nkm212523.github.io/fawtar/)<br>E-invoicing for UAE SMEs | 🤖 [**Rafiq AI**](https://nkm212523.github.io/rafiq-ai/)<br>AI support agent + evals | ◐ [**Mizan AI**](https://nkm212523.github.io/mizan-ai/)<br>SME finance copilot |
 | 🛒 [**Souqly**](https://nkm212523.github.io/souqly/)<br>Smart cart & checkout | 📦 [**Souqly Seller**](https://nkm212523.github.io/souqly-seller/)<br>11.11 campaign tool | 🧴 [**Ateer**](https://nkm212523.github.io/ateer/)<br>Perfume brand app |
 | ✦ [**Nujoom**](https://nkm212523.github.io/nujoom/)<br>Shared loyalty program | ✈️ [**Sahra Air**](https://nkm212523.github.io/sahra-air/)<br>Disruption rebooking | 🏙️ [**Sukoon**](https://nkm212523.github.io/sukoon/)<br>Fractional real estate |
+| 🛎️ [**Diyafa**](https://nkm212523.github.io/diyafa/)<br>No-app hotel check-in | 🔁 [**Feedback Hub**](https://nkm212523.github.io/feedback-hub/)<br>Closed-loop feedback | |
 
 ### 🔬 Research & customer feedback
 - 🗣️ [Discovery kit](https://nkm212523.github.io/work/fawtar-discovery.html): research plan, screener, interview guide, synthesis
